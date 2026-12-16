@@ -2,7 +2,7 @@
 
 **NitroForge 9B** — decompiling & recompiling Nintendo DS code with Metrowerks CodeWarrior.
 
-> 🤗 **Model weights (GGUF + model card): [huggingface.co/Dazamma/NitroForge-9B](https://huggingface.co/Dazamma/NitroForge-9B)**
+> 🤗 **Model weights (GGUF + model card): [huggingface.co/Dazamma/NitroForge-9B](https://huggingface.co/Twyx-22/NitroForge-9B)**
 
 Derived from **Ornith-1.5-9B** (MIT) via QLoRA. Reconstructs compilable C/C++ from ARM/Thumb assembly, aiming to match the reference binary.
 
